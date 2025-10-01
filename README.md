@@ -41,7 +41,7 @@
 ## 📂 Featured Projects
 ### 🔹 KosKuy  
 > A third-party web platform that connects **boarding house owners and tenants**.  
-✅ Project completed and deployed.  
+✅ Project completed and deployed. [here](https://github.com/ibnueffendi/KosKuy)
 
 ### 🔹 KaloriKita  
 > A web catering platform for **diet & bulking meal plans**, with future **dashboard analytics**.  
