@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Ibnu Effendi  
 
-🎓 **IT Student** at Universitas Udayana (Semester 3)  
+🎓 **IT Student** at Universitas Udayana (Semester 5)  
 🌐 Interested in **Network, IoT, and Data Analytics**  
 📚 I love learning about **philosophy** and eating **Indomie** 🍜  
 
